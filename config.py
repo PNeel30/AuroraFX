@@ -1,0 +1,3 @@
+MT5_LOGIN = 105769936
+MT5_PASSWORD = "6bChLv@p"
+MT5_SERVER = "MetaQuotes-Demo"
